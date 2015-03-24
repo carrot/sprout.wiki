@@ -1,1 +1,1 @@
-Welcome to the sprout wiki!
+Check out the list of [Sprout Templates](https://github.com/carrot/sprout/wiki/Sprout-Templates)
