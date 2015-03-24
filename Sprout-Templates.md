@@ -7,3 +7,4 @@
 - [sprout-node](https://github.com/carrot/sprout-node) - a base template for node projects (coffeescript)
 - [sprout-static-cms](https://github.com/carrot/sprout-static-cms) - sprout template for building a static CMS with Roots, [Contentful](http://contentful.com/), and [Netlify](http://netlify.com). More info [here](http://carrot.is/coding/static_cms)
 - [sprout-middleware](https://github.com/carrot/sprout-middleware) - a sprout template for creating connect/express middleware
+- [roots-base](https://github.com/roots-dev/base) - the base template for [roots](http://roots.cx) projects
