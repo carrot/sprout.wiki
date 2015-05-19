@@ -1,7 +1,7 @@
 ## Sprout Templates
 
 - [sprout-sprout](https://github.com/carrot/sprout-sprout) - a sprout template for creating, well, other sprout templates
-- [sprout-express](https://github.com/carrot/sprout-express) - [wip] a very basic express app template
+- [sprout-express](https://github.com/carrot/sprout-express) - a very basic express app template
 - [sprout-roots-marionette](https://github.com/carrot/sprout-roots-marionette) - a template for roots v3 paired with marionette and require.js
 - [sprout-roots-extension](https://github.com/carrot/sprout-roots-extension) - a sprout template for creating [roots extensions](http://roots.cx/extensions)
 - [sprout-node](https://github.com/carrot/sprout-node) - a base template for node projects (coffeescript)
