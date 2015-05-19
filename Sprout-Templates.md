@@ -10,3 +10,4 @@
 - [roots-base](https://github.com/roots-dev/base) - the base template for [roots](http://roots.cx) projects
 - [sprout-commonjs-lib](https://github.com/wilmoore/sprout-commonjs-lib) - Sprout based Node/CommonJS package generator.
 - [sprout-email](https://github.com/carrot/sprout-email) - a sprout template that uses grunt, jade, and stylus to build HTML Emails
+- [sprout-example](https://github.com/carrot/sprout-example) - an example sprout template to demonstrate sprout's features
